@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Farmer Advisory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <img src="https://cdn-icons-png.flaticon.com/512/2909/2909769.png" class="logo">
+    <div>
+      <h1 id="title">AI Farmer Advisory System</h1>
+      <p id="subtitle">Smart Agriculture Guidance</p>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <select id="langSelect" onchange="changeLanguage()">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिंदी</option>
+    </select>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/219/219983.png"
+         class="farmer-pic"
+         onclick="toggleProfile()">
+
+    <button class="header-btn" onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<nav>
+  <a href="#home" id="navHome">Home</a>
+  <a href="#query" id="navQuery">Ask Query</a>
+  <a href="#crop" id="navCrop">Crop</a>
+  <a href="#weather" id="navWeather">Weather</a>
+  <a href="#market" id="navMarket">Market</a>
+  <a href="#profile" id="navProfile">Profile</a>
+</nav>
+
+<section id="home">
+  <h2 id="homeTitle">Home / Dashboard</h2>
+  <div class="card">
+    <p id="weatherText">🌤 Current Weather: Sunny, 30°C</p>
+    <p id="tipText">🌱 Today’s Tip: Water crops early morning</p>
+    <button id="askBtn" onclick="goQuery()">Ask a Question</button>
+  </div>
+</section>
+
+<section id="query">
+  <h2 id="queryTitle">Ask Farmer Query</h2>
+  <div class="card">
+    <textarea id="question" placeholder="Ask your farming question"></textarea>
+    <button onclick="startVoice()">🎤 Voice</button>
+    <button onclick="getAnswer()">Submit</button>
+    <div id="answer"></div>
+  </div>
+</section>
+
+<section id="crop">
+  <h2 id="cropTitle">Crop Advisory</h2>
+  <div class="card">
+    <p>Crop guidance, fertilizer & stage-wise advice</p>
+  </div>
+</section>
+
+<section id="weather">
+  <h2 id="weatherTitle">Weather Advisory</h2>
+  <div class="card">
+    <p>Weekly forecast and rain alerts</p>
+  </div>
+</section>
+
+<section id="market">
+  <h2 id="marketTitle">Market Prices</h2>
+  <div class="card">
+    <p><b>Crop:</b> Rice</p>
+    <p>Price per bag (50kg): ₹<span id="ricePrice"></span></p>
+
+    <label>Select number of bags</label>
+    <input type="number" id="bags" min="1" value="1" onchange="calculatePrice()">
+
+    <p><b>Total Price:</b> ₹<span id="totalPrice"></span></p>
+    <button onclick="refreshMarket()">🔄 Refresh Price</button>
+  </div>
+</section>
+
+<section id="profile">
+  <h2 id="profileTitle">Farmer Profile</h2>
+  <div class="card">
+    <input placeholder="Location">
+    <input placeholder="Crop Details">
+    <input placeholder="Farm Size">
+  </div>
+</section>
+
+<footer>
+  <p>Siddharth Hack Fest 2K26 | Agriculture & Rural Development</p>
+</footer>
+
+<!-- FARMER POPUP -->
+<div id="profilePopup" class="profile-popup">
+  <h3>Farmer Details</h3>
+  <p><b>Name:</b> Ramesh</p>
+  <p><b>Location:</b> Andhra Pradesh</p>
+  <p><b>Crop:</b> Rice</p>
+  <p><b>Farm Size:</b> 5 Acres</p>
+  <button onclick="toggleProfile()">Close</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

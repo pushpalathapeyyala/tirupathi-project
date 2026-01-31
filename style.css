@@ -1,0 +1,129 @@
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f1f8f1;
+}
+
+/* LOGIN */
+.login-body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.login-card{
+  background:white;
+  padding:30px;
+  width:320px;
+  text-align:center;
+  border-radius:12px;
+}
+.login-logo{ height:70px; }
+
+/* HEADER */
+header{
+  background:#1b5e20;
+  color:white;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.header-left{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+.logo{ height:55px; }
+
+.header-right{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.header-btn{
+  background:white;
+  color:#1b5e20;
+  font-weight:bold;
+  padding:8px 14px;
+  border-radius:5px;
+  border:none;
+}
+
+.farmer-pic{
+  height:45px;
+  border-radius:50%;
+  cursor:pointer;
+  border:2px solid white;
+}
+
+/* NAV */
+nav{
+  background:#2e7d32;
+  padding:10px;
+  text-align:center;
+}
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* CONTENT */
+section{
+  padding:40px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+textarea,input,select{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+}
+
+button{
+  background:#2e7d32;
+  color:white;
+  padding:10px 18px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+button:hover{ background:#1b5e20; }
+
+#answer{
+  background:#eef6ee;
+  padding:10px;
+  margin-top:10px;
+  border-radius:6px;
+}
+
+/* PROFILE POPUP */
+.profile-popup{
+  display:none;
+  position:fixed;
+  top:20%;
+  right:20px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.3);
+  z-index:1000;
+}
+
+/* FOOTER */
+footer{
+  background:#1b5e20;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
